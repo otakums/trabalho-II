@@ -1,0 +1,16 @@
+#include <stdio.h>
+
+int main() {
+    int soma = 0, dado;
+
+    while (soma < 20) {
+        printf("Digite o valor do dado (1 a 6): ");
+        scanf("%d", &dado);
+
+        soma += dado;  
+    }
+
+    printf("Fim do jogo! A soma final foi: %d\n", soma);
+
+    return 0;
+}

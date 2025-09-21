@@ -1,0 +1,22 @@
+#include <stdio.h>
+
+int main() {
+    int palpite, secreto = 37;  
+                                
+
+    do {
+        printf("Digite seu palpite (1 a 50): ");
+        scanf("%d", &palpite);
+
+        if (palpite > secreto) {
+            printf("O numero secreto eh menor!\n");
+        } else if (palpite < secreto) {
+            printf("O numero secreto eh maior!\n");
+        }
+
+    } while (palpite != secreto);
+
+    printf("Parabens! Voce acertou o numero %d!\n", secreto);
+
+    return 0;
+}
